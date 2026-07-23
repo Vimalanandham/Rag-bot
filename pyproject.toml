@@ -1,0 +1,15 @@
+[project]
+name = "medical-rag-bot"
+version = "0.1.0"
+description = "A medical retrieval-augmented generation bot using Gemini and ChromaDB."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.dependencies]
+flask = "^3.0"
+python-dotenv = "^1.0"
+google-genai = "*"
+chromadb = "*"
+
+[project.urls]
+Homepage = "https://example.com"

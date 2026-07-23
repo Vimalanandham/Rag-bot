@@ -1,0 +1,4 @@
+[
+  "tests/test_app.py::test_chunk_overlap_returns_chunks",
+  "tests/test_app.py::test_load_documents_from_folder_reads_markdown_files"
+]
